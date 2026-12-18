@@ -9,7 +9,7 @@ window.VIDEOS_DATA = [
   {"title": "Casa Fernandez Staycation", "category": "Travel", "year": 2026, "duration": "0:57", "type": "file", "id": "videos/casa.mp4", "thumb": "images/summer-trip.jpg"},
   {"title": "Delton Aire", "category": "Appliances", "year": 2026, "duration": "0:46", "type": "file", "id": "videos/delton.mp4", "thumb": "images/city-night.jpg"},
   {"title": "V-boys Korean Surplus", "category": "Appliances", "year": 2025, "duration": "0:12", "type": "file", "id": "videos/vboys.mp4", "thumb": ""},
-  {"title": "Fails of the year", "category": "Comedy", "year": 2024, "duration": "7:02", "type": "youtube", "id": "YOUTUBE_ID_4", "thumb": ""}
+  {"title": "Sir Prince Global Manpower Services", "category": "Outsourcing", "year": 2026, "duration": "0:37", "type": "file", "id": "videos/prince.mp4", "thumb": ""}
 ];
 
 /* HERO BACKGROUND (all optional). Priority: video, then image, then the featured video's thumbnail, then a built-in glow.
