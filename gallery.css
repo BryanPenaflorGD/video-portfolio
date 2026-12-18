@@ -1,0 +1,36 @@
+/* Screenshot pinboard and viewer. Only shown once you add real screenshots in gallery.js. */
+.wall-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--sp4);margin-top:var(--sp8)}
+.wall-hint{color:var(--muted)}
+.wall-hint .t{display:none}
+.wall-btns{display:flex;gap:var(--sp2)}
+.wall-btns button,.lb-ctl button{min-height:2.75rem;padding:0 var(--sp4);border-radius:var(--r1);border:1px solid var(--edge);background:none;font-weight:700;font-size:1rem;cursor:pointer}
+.wall-btns button:hover,.lb-ctl button:hover{border-color:var(--ink)}
+.wall{position:relative;margin-top:var(--sp4);height:640px;transition:height .5s ease-out}
+.pin{position:absolute;left:0;top:0;width:var(--fw,208px);padding:var(--sp2) var(--sp2) 0;border:1px solid var(--line);border-radius:var(--r2);background:var(--panel);box-shadow:0 4px 16px rgba(0,0,0,.4);color:var(--ink);text-align:left;font:inherit;cursor:pointer;z-index:var(--z,1);
+  transform:translate(var(--x,0px),var(--y,0px)) rotate(var(--r,0deg)) scale(var(--s,1));
+  transition:transform .5s ease-out,box-shadow .2s,opacity .4s;transition-delay:var(--delay,0s)}
+.settled .pin{--delay:0s}
+.pin:hover,.pin:focus-visible{--s:1.04;--r:0deg;z-index:800;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.pin.drag{--s:1.04;--r:0deg;z-index:1000;cursor:grabbing;transition:box-shadow .2s}
+.pin.drag *{pointer-events:none}
+.ph{position:relative;display:block;aspect-ratio:4/5;border-radius:var(--r1);overflow:hidden;background:#0c0c0c}
+.ph img{position:absolute;inset:0;width:100%;height:100%;-webkit-user-drag:none;user-select:none}
+.ph .bg{object-fit:cover;filter:blur(12px) brightness(.55);transform:scale(1.25)}
+.ph .fg{object-fit:contain}
+.cap{display:flex;align-items:center;height:2rem;padding:0 var(--sp1);font-size:1rem;font-weight:700;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (prefers-reduced-motion:no-preference){
+  .js .wall:not(.go) .pin{opacity:0;transform:translate(var(--x,0px),calc(var(--y,0px) - 48px)) rotate(var(--r,0deg))}
+  .wall.go .pin{transition-delay:calc(var(--i)*.06s)}
+  .wall.settled .pin{transition-delay:0s}
+}
+dialog#lb{border:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100svh;padding:var(--sp4);color:#fff;overflow:hidden}
+dialog#lb[open]{display:grid;place-items:center;grid-template-rows:1fr auto;gap:var(--sp4)}
+dialog#lb::backdrop{background:rgba(0,0,0,.92)}
+.lb-fig{margin:0;display:grid;justify-items:center;align-content:center;gap:var(--sp3);min-height:0}
+.lb-fig img{max-width:min(92vw,720px);max-height:calc(100svh - 11rem);width:auto;height:auto;border-radius:var(--r2);background:#0c0c0c}
+.lb-fig figcaption{color:#e4e2dc;font-weight:700}
+.lb-ctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:var(--sp2)}
+.lb-ctl span{color:#cfccc5;min-width:5rem;text-align:center;font-variant-numeric:tabular-nums}
+.lb-ctl .lb-x{background:#fff;color:#111;border-color:#fff}
+@media (max-width:700px){.wall-hint .m{display:none}.wall-hint .t{display:inline}}
+@media (hover:none){.wall-hint .m{display:none}.wall-hint .t{display:inline}}

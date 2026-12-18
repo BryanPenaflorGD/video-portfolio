@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TwoTie Works – Vertical video compilations</title>
+<meta name="description" content="Vertical video compilations, montages and highlight reels for TikTok, Instagram Reels and YouTube Shorts.">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="testimonials.css">
+<link rel="stylesheet" href="gallery.css">
+<!-- Analytics (optional, OFF by default so no visitor data is collected).
+     To enable cookie-free counting with GoatCounter, replace YOURCODE and uncomment,
+     then mention it in privacy.html:
+<script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+-->
+</head>
+<body>
+<a class="skip" href="#main">Skip to videos</a>
+<header class="top">
+  <a class="brand" href="#top">TwoTie Works</a>
+  <nav aria-label="Main"><a class="keep" href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a class="last" href="#contact">Contact</a></nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>I edit vertical video compilations.</h1>
+      <p class="lead">Send me your raw footage and I'll cut it into compilations, montages and highlight reels for TikTok, Instagram Reels and YouTube Shorts.</p>
+      <a class="btn" href="#contact">Start a project</a>
+    </div>
+    <div class="hero-art">
+      <div class="phone"><div class="screen" id="heroScreen"></div>
+        <button class="hit" id="heroHit" type="button" hidden></button>
+      </div>
+      <p class="feat" id="heroCap"></p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <main id="main">
+    <section class="work" id="work" aria-labelledby="workTitle" aria-busy="true">
+      <div class="work-head">
+        <h2 class="title" id="workTitle">Work</h2>
+        <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+      </div>
+      <p class="hint"><span class="m">Hover a title to preview it. Click to play it here.</span><span class="t">Tap a title to play it.</span></p>
+      <div class="studio" id="studio">
+        <ol class="reel" id="reel" aria-live="polite"></ol>
+        <div class="stage-col">
+          <button class="reel-close" id="reelClose" type="button" aria-label="Close the video viewer">Close</button>
+          <span class="reel-count" id="reelCount"></span>
+          <span class="swipe" aria-hidden="true">Swipe up for the next video</span>
+          <div class="phone"><div class="screen" id="screen"></div></div>
+          <div class="now">
+            <div><p class="now-t" id="nowTitle"></p><p class="now-m" id="nowMeta"></p><p class="now-n" id="nowNote"></p></div>
+            <div class="ctl">
+              <button type="button" id="prev">Previous</button>
+              <button type="button" id="next">Next</button>
+              <button type="button" id="full">Full screen</button>
+            </div>
+            <a class="text-link" id="nowLink" href="#" target="_blank" rel="noopener" hidden>Trouble playing? Open it in a new tab</a>
+          </div>
+        </div>
+      </div>
+      <div id="workState" aria-live="polite" hidden></div>
+      <noscript><p>This site needs JavaScript to show the videos. Please turn it on, or email <a href="mailto:you@example.com">you@example.com</a>.</p></noscript>
+    </section>
+
+    <!-- Reviews only appear once you add real ones in testimonials.js or gallery.js -->
+    <section class="band" id="reviews" aria-labelledby="revTitle" hidden>
+      <h2 class="title" id="revTitle">Reviews</h2>
+      <div id="wallBlock" hidden>
+        <div class="wall-head">
+          <p class="wall-hint"><span class="m">Drag them around, or click one to read it.</span><span class="t">Tap one to read it.</span></p>
+          <div class="wall-btns"><button type="button" id="shuffle">Shuffle</button><button type="button" id="tidy">Tidy up</button></div>
+        </div>
+        <div class="wall" id="wall" aria-label="Screenshots of client messages"></div>
+      </div>
+      <div id="talkBlock" hidden><div class="talk" id="talk"></div></div>
+    </section>
+
+    <!-- Edit these three to match what you actually offer -->
+    <section class="band" id="services" aria-labelledby="svcTitle">
+      <h2 class="title reveal" id="svcTitle">Services</h2>
+      <div class="services">
+        <article class="reveal"><h3>Compilations</h3><p>Many clips combined into one video: a trip, an event, a season, or a set of your best moments, in an order that makes sense.</p></article>
+        <article class="reveal" style="--d:.1s"><h3>Montages and highlight reels</h3><p>A short video built around one theme or moment and cut to a music track you choose.</p></article>
+        <article class="reveal" style="--d:.2s"><h3>Vertical exports</h3><p>Everything is made in 9:16 so it fills the screen on TikTok, Instagram Reels and YouTube Shorts.</p></article>
+      </div>
+    </section>
+
+    <section class="band about" id="about" aria-labelledby="aboutTitle">
+      <h2 class="title reveal" id="aboutTitle">About</h2>
+      <!-- Replace with a few sentences about you: who you are, what footage you work with, how you work. -->
+      <p class="reveal">TwoTie Works edits vertical video. The videos on this page are examples of the compilations I make. If you have footage you want turned into one, use the form below.</p>
+    </section>
+  </main>
+
+  <section class="contact" id="contact" aria-labelledby="contactTitle">
+    <div>
+      <h2 class="title" id="contactTitle">Start a project</h2>
+      <p>Tell me what the video is for and where you'll post it. I'll reply by email.</p>
+    </div>
+    <form id="contactForm" novalidate>
+      <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required aria-describedby="nameErr"><p class="err" id="nameErr"></p></div>
+      <div><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="emailErr"><p class="err" id="emailErr"></p></div>
+      <div><label for="message">What do you need?</label><textarea id="message" name="message" required aria-describedby="messageErr"></textarea><p class="err" id="messageErr"></p></div>
+      <div class="hp" aria-hidden="true"><label>Leave empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div><button class="btn" type="submit" id="send">Compose email</button></div>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <span>© <span id="year"></span> TwoTie Works</span>
+    <a class="text-link" href="privacy.html">Privacy</a>
+  </footer>
+</div>
+
+<script src="videos.js"></script>
+<script src="app.js"></script>
+<script src="testimonials.js"></script>
+<script src="gallery.js"></script>
+</body>
+</html>
